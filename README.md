@@ -22,56 +22,6 @@ This project demonstrates a Three-Tier Architecture setup on AWS, consisting of:
 
 The project showcases how to host a scalable, fault-tolerant, and highly available web application using AWS cloud services.
 
-
-
-🧩 Architecture Diagram
-
-&nbsp;                               ┌──────────────────────────┐
-
-&nbsp;                │   Users / Web Browser    │
-
-&nbsp;                └────────────┬─────────────┘
-
-&nbsp;                             │
-
-&nbsp;                             ▼
-
-&nbsp;                ┌──────────────────────────┐
-
-&nbsp;                │ Application Load Balancer │
-
-&nbsp;                └────────────┬─────────────┘
-
-&nbsp;                             │
-
-&nbsp;       ┌─────────────────────┴──────────────────────┐
-
-&nbsp;       │                                            │
-
-┌──────────────────┐                       ┌──────────────────┐
-
-│  EC2 Instance 1  │                       │  EC2 Instance 2  │
-
-│ Apache + PHP App │                       │ Apache + PHP App │
-
-└──────────────────┘                       └──────────────────┘
-
-&nbsp;       │                                            │
-
-&nbsp;       └─────────────────────┬──────────────────────┘
-
-&nbsp;                             │
-
-&nbsp;                             ▼
-
-&nbsp;                ┌──────────────────────────┐
-
-&nbsp;                │     Amazon RDS (MySQL)   │
-
-&nbsp;                └──────────────────────────┘
-
-
-
 🧠 Key Learnings
 
 
